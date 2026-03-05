@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plumber Site</title>
+    <link rel="stylesheet" type="text/css" href="./style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+
+    <div class="container-main">
+        <!-- Home page -->
+        <div class="home" id="home">
+                <!-- Nav Bar -->
+                <nav>
+                    <div class="left">
+                        <div class="nav-logo">
+                            <img src="./logo.png" alt="Logo"></img>
+                        </div>
+                    </div>
+                        <i class="fa-solid fa-bars slide icon-slide" onclick="toggle()"></i>
+                    <div class="middle" id="middle">
+                        <a href="home" onclick="toggle2()">
+                            <h3>Home</h3>
+                        </a>
+                        <a href="servive" onclick="toggle2()">
+                            <h3>Services</h3>
+                        </a>
+                        <a href="booking" onclick="toggle2()">
+                            <h3>Booking</h3>
+                        </a>
+                        <a href="review" onclick="toggle2()">
+                            <h3>Review</h3>
+                        </a>
+                        <a href="aboutus" onclick="toggle2()">
+                            <h3>About Us</h3>
+                        </a>
+                    </div>
+                    <div class="right">
+                        <button>
+                            <h5>Contact Us</h5>
+                        </button>
+                    </div>                
+                </nav>
+
+                <!-- content-div -->
+                <div class="content-home">
+                    <h3>
+                        Reliable Plumbing Services Anytime You Need Us
+                    </h3>
+                    <p>
+                        From leaky tabs to full pipe Installations, we've got your back.
+                    </p>
+                </div>
+                <!-- Button-div -->
+                <div class="button-home">
+                    <button>
+                        <h4>Book a service</h4>
+                    </button>
+                    <button>
+                        <h4>Get a free Estimate</h4>
+                    </button>
+                </div>
+                <!-- Detail-div -->
+                <div class="detail-home">
+                    <div class="detail-ins">
+                        <img src="./24hrs.png" alt="">
+                        <h3>24/7 Emergency Support</h3>
+                    </div>
+                    <div class="line"></div>
+                    <div class="detail-ins">
+                        <img src="./customer-care.png" alt="">
+                        <h3>100% Service Gurantee</h3>
+                    </div>
+                    <div class="line"></div>
+                    <div class="detail-ins">
+                        <img src="./verified.png" alt="">
+                        <h3>Skilled, Verified Technicians</h3>
+                    </div>
+                </div>
+                <!-- Scroll animate div -->
+                 <div class="scroll-hme">
+                    <img src="./hme2.png" alt="" width="1500px";" height="1500px">
+                 </div>
+                 <div class="shade-hme"></div>
+        </div>
+
+        <!-- About Page -->
+        <div class="container-main about-page">
+            <h1 class="heading abt-hd">About</h1>
+            <div class="abt-main">
+                <div class="abt-lft">
+                    <div class="top">
+                        <div></div>
+                        <div></div>
+                    </div>
+                    <div class="bot">
+                        <div>
+                            <img src="./abt-3.png" alt="" height="80%" width="80%">
+                            <h3>100%</h3>
+                            <p>Work Gurantee</p>
+                        </div>
+                        <div></div>
+                    </div>
+                </div>
+                <div class="abt-ryt">
+                    <div>
+                        <ul type="disc">
+                        <li>
+                            <p>
+                                At FlowFix Pluni bing, we believe that great service starts with trust, professionalism,
+                                and a genuine commitment to solving your plumbing problems--- no matter how big or small.
+                            </p>
+                        </li>
+                    </ul>
+                    <ul type="disc">
+                        <li>
+                            <p>
+                                We're a team of trained and certified plumbers with years of hands-on experience,
+                                serving homes and businesses across Chennai, Bangalore, Hyderabad, and beyond. From
+                                emergency leak repairs to complete bathroom installations, we handle every job with care
+                                and precision.
+                            </p>
+                        </li>
+                    </ul>
+                    <h1>Our goals :</h1>
+                    <p class="abt-p">To make plumbing stress-free, affordable, and reliable for every customer we serve.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Service-Page -->
+        <div class="service-page">
+            <h1 class="heading">Our Plumming Services</h1>
+            <p class="text-center">
+                From Quick fixes to full Installations - we handle it all with care and precion.
+            </p>
+
+            <div class="srvc-main">
+                <!-- Box-1 -->
+                <div class="service">
+                    <div class="srvc-cnt">
+                        <div></div>
+                        <h5>Bathroom Fitting & Tap Repairs</h5>
+                        <p>Fix dripping faucets, replace old showers, or install stylish fixtures</p>
+                        <button>
+                            <h6>Book Now</h6><i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="srvc-ins1 srvc-ins"></div>
+                    <div class="srvc-ins2 srvc-ins"></div>
+                </div>
+                <!-- Box-2 -->
+                <div class="service">
+                    <div class="srvc-cnt">
+                        <div></div>
+                        <h5>Bathroom Fitting & Tap Repairs</h5>
+                        <p>Fix dripping faucets, replace old showers, or install stylish fixtures</p>
+                        <button>
+                            <h6>Book Now</h6><i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="srvc-ins1 srvc-ins"></div>
+                    <div class="srvc-ins2 srvc-ins"></div>
+                </div>
+                <!-- Box-3 -->
+                <div class="service">
+                    <div class="srvc-cnt">
+                        <div></div>
+                        <h5>Bathroom Fitting & Tap Repairs</h5>
+                        <p>Fix dripping faucets, replace old showers, or install stylish fixtures</p>
+                        <button>
+                            <h6>Book Now</h6><i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="srvc-ins1 srvc-ins"></div>
+                    <div class="srvc-ins2 srvc-ins"></div>
+                </div>
+                <!-- Box-4 -->
+                <div class="service">
+                    <div class="srvc-cnt">
+                        <div></div>
+                        <h5>Bathroom Fitting & Tap Repairs</h5>
+                        <p>Fix dripping faucets, replace old showers, or install stylish fixtures</p>
+                        <button>
+                            <h6>Book Now</h6><i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="srvc-ins1 srvc-ins"></div>
+                    <div class="srvc-ins2 srvc-ins"></div>
+                </div>
+                <!-- Box-5 -->
+                <div class="service">
+                    <div class="srvc-cnt">
+                        <div></div>
+                        <h5>Bathroom Fitting & Tap Repairs</h5>
+                        <p>Fix dripping faucets, replace old showers, or install stylish fixtures</p>
+                        <button>
+                            <h6>Book Now</h6><i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="srvc-ins1 srvc-ins"></div>
+                    <div class="srvc-ins2 srvc-ins"></div>
+                </div>
+                <!-- Box-6 -->
+                <div class="service">
+                    <div class="srvc-cnt">
+                        <div></div>
+                        <h5>Bathroom Fitting & Tap Repairs</h5>
+                        <p>Fix dripping faucets, replace old showers, or install stylish fixtures</p>
+                        <button>
+                            <h6>Book Now</h6><i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="srvc-ins1 srvc-ins"></div>
+                    <div class="srvc-ins2 srvc-ins"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Packages page -->
+        <div class="container-main package-page">
+            <h1 class="heading">Compare service packages</h1>
+            <!-- Table -->
+            <table>
+                <!-- Table Header -->
+                <tr class="row-1">
+                    <th>Features/Services</th>
+                    <th>Basic Fix <h5>Rs.499</h5>
+                    </th>
+                    <th>Basic Fix <h5>Rs.499</h5>
+                    </th>
+                    <th>Basic Fix <h5>Rs.499</h5>
+                    </th>
+                    <th>Basic Fix <h5>Rs.499</h5>
+                    </th>
+                </tr>
+                <!-- Row-1 -->
+                <tr>
+                    <th>Tap Repairs / minor Leaks</th>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- Row-2 -->
+                <tr>
+                    <th>Drain Cleaning</th>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- Row-3 -->
+                <tr>
+                    <th>Shower or Tap Replacement</th>
+                    <td></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- Row-4 -->
+                <tr>
+                    <th>Pipe Tighrening & Re-fitting</th>
+                    <td></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- Row-5 -->
+                <tr>
+                    <th>Water Heater Installation</th>
+                    <td></td>
+                    <td></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- Row-6 -->
+                <tr>
+                    <th>Safety Check for Installations</th>
+                    <td></td>
+                    <td></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- Row-7 -->
+                <tr>
+                    <th>Emergency Fix Support</th>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- Row-8 -->
+                <tr>
+                    <th>1-Month Free Maintanance</th>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><i class="fa-regular fa-square-check"></i></td>
+                </tr>
+                <!-- row-9 -->
+                <tr class="row-9">
+                    <td></td>
+                    <th><button class="btn">Book Now</button></th>
+                    <th><button class="btn">Book Now</button></th>
+                    <th><button class="btn">Book Now</button></th>
+                    <th><button class="btn">Book Now</button></th>
+                </tr>
+            </table>
+        </div>
+
+        <!-- review-Page -->
+        <div class="review-page">
+            <h1 class="heading">Testimonials</h1>
+            <p>What Our Customer Says!  </p>
+            <div class="review-main" id="rvw-main">
+                <!-- box-1 -->
+                <div class="ins-test rv-box1">
+                    <div class="img-test">
+                        <img src="./comma.png" alt="">
+                        <img src="./comma.png" alt="">
+                    </div>
+                    <img src="./star.png" alt=""></img>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta pariatur vel tempore nesciunt
+                        </p>
+                    </div>
+                    <div class="line-test"></div>
+                    <div class="cnt-test">
+                        <div>
+                            <img src="" alt="">
+                        </div>
+                        <h3>Krish</h3>
+                    </div>
+                </div>
+                <!-- box-2 -->
+                <div class="ins-test rv-box2">
+                    <div class="img-test">
+                        <img src="./comma.png" alt="">
+                        <img src="./comma.png" alt="">
+                    </div>
+                    <img src="./star.png" alt=""></img>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta pariatur vel tempore nesciunt
+                        </p>
+                    </div>
+                    <div class="line-test"></div>
+                    <div class="cnt-test">
+                        <div>
+                            <img src="" alt="">
+                        </div>
+                        <h3>Mobarak</h3>
+                    </div>
+                </div>
+                <!-- box-3 -->
+                <div class="ins-test rv-box3">
+                    <div class="img-test">
+                        <img src="./comma.png" alt="">
+                        <img src="./comma.png" alt="">
+                    </div>
+                    <img src="./star.png" alt=""></img>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta pariatur vel tempore nesciunt
+                        </p>
+                    </div>
+                    <div class="line-test"></div>
+                    <div class="cnt-test">
+                        <div>
+                            <img src="" alt="">
+                        </div>
+                        <h3>Leesha</h3>
+                    </div>
+                </div>
+                <!-- Box-4 -->
+                 <div class="ins-test rv-box4">
+                    <div class="img-test">
+                        <img src="./comma.png" alt="">
+                        <img src="./comma.png" alt="">
+                    </div>
+                    <img src="./star.png" alt=""></img>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta pariatur vel tempore nesciunt
+                        </p>
+                    </div>
+                    <div class="line-test"></div>
+                    <div class="cnt-test">
+                        <div>
+                            <img src="" alt="">
+                        </div>
+                        <h3>Tom</h3>
+                    </div>
+                </div>
+                <!-- Box-5 -->
+                 <div class="ins-test rv-box4">
+                    <div class="img-test">
+                        <img src="./comma.png" alt="">
+                        <img src="./comma.png" alt="">
+                    </div>
+                    <img src="./star.png" alt=""></img>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta pariatur vel tempore nesciunt
+                        </p>
+                    </div>
+                    <div class="line-test"></div>
+                    <div class="cnt-test">
+                        <div>
+                            <img src="" alt="">
+                        </div>
+                        <h3>Stokes</h3>
+                    </div>
+                </div>
+                <!-- Box-6 -->
+                 <div class="ins-test rv-box4">
+                    <div class="img-test">
+                        <img src="./comma.png" alt="">
+                        <img src="./comma.png" alt="">
+                    </div>
+                    <img src="./star.png" alt=""></img>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta pariatur vel tempore nesciunt
+                        </p>
+                    </div>
+                    <div class="line-test"></div>
+                    <div class="cnt-test">
+                        <div>
+                            <img src="" alt="">
+                        </div>
+                        <h3>krish</h3>
+                    </div>
+                </div>
+                <!-- Box-7 -->
+                 <div class="ins-test rv-box4">
+                    <div class="img-test">
+                        <img src="./comma.png" alt="">
+                        <img src="./comma.png" alt="">
+                    </div>
+                    <img src="./star.png" alt=""></img>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta pariatur vel tempore nesciunt
+                        </p>
+                    </div>
+                    <div class="line-test"></div>
+                    <div class="cnt-test">
+                        <div>
+                            <img src="" alt="">
+                        </div>
+                        <h3>krish</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Questions page -->
+        <div class="container-main qstn-page">
+            <h1 class="heading">Questions</h1>
+            <div class="qstn-main">
+                <div class="ins-qstn1">
+                    <div>
+                        <h3>FAQ'S</h3>
+                        <p>Do you have<br>more questions? </p>
+                        <button>Call Us</button>
+                    </div>
+                </div>
+                <!-- Q-Box -->
+                <div class="ins-qstn2"> 
+                </div>
+            </div>
+
+
+
+
+
+        </div>
+
+        <!-- Footer Page -->
+        <div class="container-main footer-page">
+            <div>
+                <h3>Home</h3>
+                <h3>booking</h3>
+                <h3>services</h3>
+                <div>
+                    <img src="./logo.png" class="logo" alt="logo"></img>
+                </div>
+                <h3>FAQ'S</h3>
+                <h3>Review</h3>
+                <h3>About Us</h3>
+            </div>
+            <div>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+            <h5>&#9400; 2025 Flow-Fix Plumbing. All rights reserved.</h5>
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="./index.js" > </script>
+</body>
+</html>
